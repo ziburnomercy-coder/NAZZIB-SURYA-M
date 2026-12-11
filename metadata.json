@@ -1,0 +1,6 @@
+{
+  "name": "ArmadaFlow — Sewa Kendaraan",
+  "description": "Sistem operasional penyewaan kendaraan: pemantauan armada, master data, log transaksi, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
